@@ -1,3 +1,3 @@
-### 7.- En la Wiki de su repositorio: explique con sus propias palabras cuál es la diferencia entre memoria dinámica y estática. ¿Cuáles son las características de cada una? ¿En qué casos se debe usar cada una?
+### En la Wiki de su repositorio: explique con sus propias palabras cuál es la diferencia entre memoria dinámica y estática. ¿Cuáles son las características de cada una? ¿En qué casos se debe usar cada una?
 
 La diferencia entre memoria dinámica y estática radica en que la primera la información se guarda de forma aleatoria, mientras que en el segundo de manera secuencial. Además, utilizamos la memoria dinámica (usando funciones como malloc, calloc o realloc), cuando no conocemos con antelación la cantidad de memoria a reservar, mientras que la estática, requiere que declaremos de forma anticipada la cantidad de memoria a usar.
